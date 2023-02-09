@@ -5,4 +5,4 @@ class VendorSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = Vendor
-        fields = '__all__'
+        fields = ['id', 'name', 'created_at']
